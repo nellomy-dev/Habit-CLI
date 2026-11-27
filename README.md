@@ -1,2 +1,9 @@
-# Terminal-Habit
-Habit CLI :fire: — Minimal terminal habit tracker with streaks. One Python file, zero dependencies, fully local. Three commands: add, done, list. Data stays in ~/.habits.json. MIT licensed.
+Habit CLI :fire: — A minimal, no-nonsense habit tracker that lives in your terminal. Track your daily habits with a single command, watch your streaks grow, and keep your data entirely on your own machine. No accounts, no sync, no subscriptions — just one Python file and a JSON file in your home directory.
+
+Most habit trackers are mobile apps or web services packed with features you never asked for: sign-ups, ads, cloud sync, notifications, and dashboards. Habit CLI does exactly one thing well — it lets you mark a habit as done for today and see how many days in a row you've kept it up. It's built for developers and terminal lovers who want a fast, private, friction-free way to build better routines without leaving the command line.
+
+Everything is stored locally in ~/.habits.json, so nothing ever leaves your machine — no servers, no telemetry, no accounts. It runs on pure Python 3.8+ standard library with zero dependencies, meaning there's nothing to install and nothing to break. Habits are saved as a simple JSON object mapping each habit name to a list of completed dates, and a streak is calculated by walking backwards from today while consecutive dates exist. The current day is marked with :white_check_mark: or :white_large_square: in the list view, and everything fits in a single, readable file you can fork, extend, and make your own.
+
+Usage is dead simple — just three commands: add, done, and list. Run python habit.py add "Read 30 min" to create a habit, python habit.py done "Read 30 min" to mark it complete and see your current streak, and python habit.py list to view all habits with their streaks and totals. Planned improvements include delete and reset commands, colored terminal output, graceful handling of corrupted JSON, unit tests with GitHub Actions CI, optional weekly and monthly statistics, and export to CSV or Markdown.
+
+Habit CLI is for developers who live in the terminal, anyone who wants a private offline habit log, and people learning Python who want a small, readable, real-world project to study. It is released under the MIT license, free to use, modify, and share.
