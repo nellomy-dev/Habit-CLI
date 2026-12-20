@@ -1,6 +1,6 @@
 name: Build Habit CLI APK
 
-on:
+"on":
   workflow_dispatch:
   push:
     branches:
