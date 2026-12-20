@@ -1,9 +1,63 @@
-Habit CLI :fire: — A minimal, no-nonsense habit tracker that lives in your terminal. Track your daily habits with a single command, watch your streaks grow, and keep your data entirely on your own machine. No accounts, no sync, no subscriptions — just one Python file and a JSON file in your home directory.
+:computer: Habit CLI
 
-Most habit trackers are mobile apps or web services packed with features you never asked for: sign-ups, ads, cloud sync, notifications, and dashboards. Habit CLI does exactly one thing well — it lets you mark a habit as done for today and see how many days in a row you've kept it up. It's built for developers and terminal lovers who want a fast, private, friction-free way to build better routines without leaving the command line.
+Build better habits, one command at a time.
 
-Everything is stored locally in ~/.habits.json, so nothing ever leaves your machine — no servers, no telemetry, no accounts. It runs on pure Python 3.8+ standard library with zero dependencies, meaning there's nothing to install and nothing to break. Habits are saved as a simple JSON object mapping each habit name to a list of completed dates, and a streak is calculated by walking backwards from today while consecutive dates exist. The current day is marked with :white_check_mark: or :white_large_square: in the list view, and everything fits in a single, readable file you can fork, extend, and make your own.
+:globe_with_meridians: English
 
-Usage is dead simple — just three commands: add, done, and list. Run python habit.py add "Read 30 min" to create a habit, python habit.py done "Read 30 min" to mark it complete and see your current streak, and python habit.py list to view all habits with their streaks and totals. Planned improvements include delete and reset commands, colored terminal output, graceful handling of corrupted JSON, unit tests with GitHub Actions CI, optional weekly and monthly statistics, and export to CSV or Markdown.
+Habit CLI is a terminal-style habit tracking application designed to help people build better routines, stay consistent, and organize their daily lives.
 
-Habit CLI is for developers who live in the terminal, anyone who wants a private offline habit log, and people learning Python who want a small, readable, real-world project to study. It is released under the MIT license, free to use, modify, and share.
+The project combines a minimalist command-line interface with a simple and accessible user experience.
+
+:dart: Project Goals
+
+- Make habit tracking simple and convenient.
+- Encourage consistency and personal growth.
+- Provide a clean terminal-inspired experience.
+- Keep the application lightweight and accessible.
+
+:hammer_and_wrench: Technology
+
+The project is built using web technologies.
+
+:link: Official Website
+
+https://nellomy-dev.github.io/Terminal-Habit/
+
+:busts_in_silhouette: Project Team
+
+- nellomy-dev — Project owner.
+- nellomy — Documentation.
+- nellomy-coder — Development.
+
+---
+
+:ru: Русский
+
+Habit CLI — приложение для отслеживания привычек в стиле терминала. Оно создано, чтобы помогать пользователям формировать полезные привычки, сохранять регулярность и организовывать повседневную жизнь.
+
+Проект сочетает минималистичный интерфейс командной строки с простотой использования.
+
+:dart: Цели проекта
+
+- Сделать отслеживание привычек простым и удобным.
+- Помогать пользователям развивать дисциплину.
+- Создать минималистичный интерфейс в стиле терминала.
+- Сохранять приложение лёгким и доступным.
+
+:hammer_and_wrench: Технологии
+
+Проект разработан с использованием веб-технологий.
+
+:link: Официальный сайт
+
+https://nellomy-dev.github.io/Terminal-Habit/
+
+:busts_in_silhouette: Команда проекта
+
+- nellomy-dev — Владелец проекта.
+- nellomy — Документация.
+- nellomy-coder — Разработка.
+
+---
+
+Habit CLI — Build better habits, one command at a time.
