@@ -1,136 +1,73 @@
 
-/* =================================
-   HABIT CLI — STYLES
-   ================================= */
-
-:root {
-    --bg: #080808;
-    --panel: #101010;
-    --text: #e6e6e6;
-    --muted: #888888;
-    --green: #00ff88;
-    --border: #252525;
-}
-
 * {
     box-sizing: border-box;
 }
 
 body {
     margin: 0;
-    padding: 20px;
-    min-height: 100vh;
-    background: var(--bg);
-    color: var(--text);
-    font-family: Consolas, "Courier New", monospace;
+    background: #050505;
+    color: #00ff75;
+    font-family: Consolas, monospace;
 }
 
-button,
-input,
-textarea {
-    font: inherit;
-}
-
-button {
-    cursor: pointer;
-}
-
-.terminal {
-    width: 100%;
+#terminal {
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
     max-width: 900px;
-    min-height: 500px;
-    margin: 30px auto;
-    padding: 24px;
-    background: var(--panel);
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    box-shadow: 0 0 30px #00000080;
+    margin: auto;
 }
 
-.terminal-header {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    padding-bottom: 18px;
-    border-bottom: 1px solid var(--border);
-}
-
-.terminal-dot {
-    width: 11px;
-    height: 11px;
-    border-radius: 50%;
-}
-
-.terminal-title {
-    margin-left: 10px;
-    color: var(--muted);
-    font-size: 13px;
-}
-
-.output {
-    min-height: 350px;
-    padding: 20px 0;
-    line-height: 1.7;
+#history {
+    flex: 1;
+    overflow-y: auto;
+    white-space: pre-wrap;
     overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 1.55;
 }
 
-.output .success {
-    color: var(--green);
+.line {
+    margin-bottom: 5px;
 }
 
-.output .error {
-    color: #ff5555;
-}
-
-.output .info {
-    color: #55aaff;
-}
-
-.input-line {
+.input-row {
     display: flex;
     align-items: center;
-    gap: 10px;
-    border-top: 1px solid var(--border);
-    padding-top: 18px;
+    border-top: 1px solid #174b2b;
+    padding-top: 12px;
 }
 
 .prompt {
-    color: var(--green);
-    white-space: nowrap;
+    margin-right: 9px;
+    color: #00ff75;
 }
 
-.command-input {
+input {
     flex: 1;
     min-width: 0;
-    padding: 10px;
-    color: var(--green);
     background: transparent;
-    border: none;
-    outline: none;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    font: inherit;
+    font-size: 16px;
+    caret-color: #00ff75;
 }
 
-.command-input::placeholder {
-    color: #555555;
+.green {
+    color: #00ff75;
 }
 
-::selection {
-    color: #000000;
-    background: var(--green);
+.red {
+    color: #ff5555;
 }
 
-@media (max-width: 600px) {
-    body {
-        padding: 8px;
-    }
+.yellow {
+    color: #ffd75e;
+}
 
-    .terminal {
-        margin: 10px auto;
-        padding: 15px;
-        min-height: 90vh;
-    }
-
-    .output {
-        min-height: 300px;
-        font-size: 13px;
-    }
+.muted {
+    color: #777;
 }
